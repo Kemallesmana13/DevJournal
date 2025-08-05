@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>DevJournal</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+        <h1>DevJournal</h1>
+        <img src="assets/line.webp" alt="notepad">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">MyJournal</a></li>
+                <li><a href="about.html">Statistic</a></li>
+                <li><a href="contact.html">weekly</a></li>
+                <li><a href="contact.html">monthly</a></li>
+                <li><a href="contact.html">yearly</a></li>
+            </ul>
+        </nav>
+        <button id="dark">🌙</button>
+    </header>
+    <main>
+        <section>
+        <button onclick="showPopUp()">New Entry</button>
+        <div class="popUp">
+                <form id="entryForm">
+                <input type="date" id="date" required />
+                <input type="text" id="title" placeholder="Entry title" required />
+                <textarea id="description" placeholder="What did you learn?" required></textarea>
+                <textarea id="code" placeholder="Code snippet (optional)"></textarea>
+                <button type="submit">Add Entry</button>
+                </form>
+         </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
